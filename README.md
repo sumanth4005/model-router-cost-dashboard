@@ -73,7 +73,7 @@ flowchart LR
 - **The honest cost:** 1.1% of answers were wrong but passed the quality check. The router can only be as good as its check. Calls that escalate also cost more than a single call to the right model.
 - The router edges out the baseline on quality because escalation gives a failed answer a second try, and cached answers are already verified.
 
-- Real-traffic results: [INSERT cost saved] and [INSERT usable %] once replayed against real models.
+- Not yet measured on real traffic: replaying logged requests against real models is the first next step below.
 
 ## Design decisions and trade-offs
 - **Rules before a learned classifier.** They cost nothing, are easy to explain and easy to test. Under-routing is caught by the quality check, which is why the check matters more than the classifier.
